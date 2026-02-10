@@ -5,3 +5,4 @@ Linea de codigo de master y debelop
 
 
 linea para observar diferecia en repositorios locales y remotos
+linea para mirar dos commits en un push
