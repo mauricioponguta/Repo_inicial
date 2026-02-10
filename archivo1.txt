@@ -2,3 +2,6 @@ Primer archivo de prueba de repositorios
 Segunda linea de codigo
 
 Linea de codigo de master y debelop
+
+
+linea para observar diferecia en repositorios locales y remotos
